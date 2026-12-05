@@ -1,0 +1,24 @@
+# Motor de dobra espacial
+
+Pesquisa teórica e computacional sobre métricas de dobra, relatividade geral, teoria quântica de campos e cosmologia.
+
+**Versão documental 0.1.0 — 2026-12-05.** Não existe demonstração experimental de um motor de dobra superluminal nesta revisão.
+
+## Pergunta central
+É possível obter um tensor energia-momento fisicamente realizável, incluindo contribuições quânticas renormalizadas, capaz de produzir uma geometria de dobra localizada, controlável e estável?
+
+## Linhas de investigação
+1. Métrica de Alcubierre e generalizações: decomposição ADM, condições de energia e causalidade.
+2. Vácuo quântico: correlações, estados de energia negativa, Casimir, criação real de pares e desigualdades quânticas.
+3. Cosmologia: constante cosmológica, energia escura dinâmica, matéria escura e perturbações localizadas.
+4. Validação computacional: tensores de curvatura, conservação, escalas energéticas, horizontes e estabilidade semiclassica.
+
+## Documentação
+- [Revisão inicial e referências](docs/revisao-2026-12-05.md)
+- [Hipóteses e roteiro de validação](docs/hipoteses-e-validacao.md)
+
+## Método de pesquisa e versionamento
+Registrar data de publicação e consulta, DOI/arXiv, estado editorial, hipóteses, resultados, limitações e evidência contrária. Distinguir resultados observacionais/experimentais, resultados matemáticos condicionais e conjecturas. Não confundir uma métrica prescrita com uma solução dinâmica produzida por matéria conhecida. Não apresentar preprints como resultados experimentalmente demonstrados. Novas revisões devem ser acrescentadas com data ISO e commits descritivos; preservar as versões anteriores. Sem dados pessoais ou material de terceiros integralmente reproduzido.
+
+## Status
+Fase 1: levantamento bibliográfico e formulação de hipóteses. Implementação numérica e reprodução independente ainda não realizadas.

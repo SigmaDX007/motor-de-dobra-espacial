@@ -2,7 +2,7 @@
 
 Pesquisa teórica e computacional sobre métricas de dobra, relatividade geral, teoria quântica de campos e cosmologia.
 
-**Versão documental 0.2.0 — 2026-12-05.** Não existe demonstração experimental de um motor de dobra superluminal nesta revisão.
+**Versão documental 0.3.0 — 2026-12-05.** Não existe demonstração experimental de um motor de dobra superluminal nesta revisão.
 
 ## Pergunta central
 É possível obter um tensor energia-momento fisicamente realizável, incluindo contribuições quânticas renormalizadas, capaz de produzir uma geometria de dobra localizada, controlável e estável?
@@ -16,6 +16,7 @@ Pesquisa teórica e computacional sobre métricas de dobra, relatividade geral, 
 ## Documentação
 - [Revisão inicial e referências](docs/revisao-2026-12-05.md)
 - [Hipóteses e roteiro de validação](docs/hipoteses-e-validacao.md)
+- [H06 — Conversão do vácuo, pares e curvatura](docs/H06-conversao-vacuo-e-curvatura.md)
 
 - [Benchmark numérico e resultados](docs/benchmark-2026-12-05.md)
 - [Código Python e testes](alcubierre.py)

@@ -2,7 +2,7 @@
 
 Pesquisa teórica e computacional sobre métricas de dobra, relatividade geral, teoria quântica de campos e cosmologia.
 
-**Versão documental 0.6.0 — 2026-12-05.** Não existe demonstração experimental de um motor de dobra superluminal nesta revisão.
+**Versão documental 0.7.0 — 2026-12-05.** Não existe demonstração experimental de um motor de dobra superluminal nesta revisão.
 
 ## Pergunta central
 É possível obter um tensor energia-momento fisicamente realizável, incluindo contribuições quânticas renormalizadas, capaz de produzir uma geometria de dobra localizada, controlável e estável?
@@ -23,6 +23,7 @@ Pesquisa teórica e computacional sobre métricas de dobra, relatividade geral, 
 - [Benchmark tridimensional H06](h06_weyl.py)
 - [H06 — Pulsos, memória e vorticidade](docs/H06-pulsos-memoria-vorticidade.md)
 - [Benchmark de pulsos finitos](h06_pulsos.py)
+- [H06-G — Formação de pares e energia escura](docs/H06-formacao-de-pares-e-energia-escura.md)
 
 - [Benchmark numérico e resultados](docs/benchmark-2026-12-05.md)
 - [Código Python e testes](alcubierre.py)
@@ -39,3 +40,5 @@ Fase 2: benchmark numérico inicial publicado. Nove testes unitários passaram l
 H06 fase 3: benchmark 3D em onda plana de vácuo, com cáusticas mesmo em regimes de movimento transversal limitado. Dependências usadas: NumPy 2.3.5 e SciPy 1.17.0. Execute `python -m unittest -v h06_weyl` (6 testes locais OK) e `python h06_weyl.py`. Não há solução de dobra autoconsistente.
 
 H06 fase 4: memória de velocidade de segunda ordem para pulsos tidais de integral nula e comparação de vorticidade inicial. Execute `python -m unittest -v h06_pulsos` (6 testes locais OK) e `python h06_pulsos.py`. A origem quântica dos pulsos permanece em aberto.
+
+H06-G: hipótese condicional de retenção de energia em setor dinâmico do vácuo quando a formação de pares é suprimida; comparação com modelos concorrentes de pressão efetiva de criação. Sem confirmação microscópica.

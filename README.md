@@ -2,7 +2,7 @@
 
 Pesquisa teórica e computacional sobre métricas de dobra, relatividade geral, teoria quântica de campos e cosmologia.
 
-**Versão documental 0.12.0 — 2026-12-05.** Não existe demonstração experimental de um motor de dobra superluminal nesta revisão.
+**Versão documental 0.13.0 — 2026-12-05.** Não existe demonstração experimental de um motor de dobra superluminal nesta revisão.
 
 ## Pergunta central
 É possível obter um tensor energia-momento fisicamente realizável, incluindo contribuições quânticas renormalizadas, capaz de produzir uma geometria de dobra localizada, controlável e estável?
@@ -34,6 +34,8 @@ Pesquisa teórica e computacional sobre métricas de dobra, relatividade geral, 
 - [Benchmark de Einstein–Maxwell](h06_capacitor.py)
 - [H06-J — Placas finitas e curvatura tidal](docs/H06-J-placas-finitas-e-curvatura-tidal.md)
 - [Benchmark finito](h06_placas_finitas.py)
+- [H06-J — Campo de borda e equação de Love](docs/H06-J-campo-de-borda-love.md)
+- [Benchmark eletrostático de bordas](h06_bordas.py)
 
 - [Benchmark numérico e resultados](docs/benchmark-2026-12-05.md)
 - [Código Python e testes](alcubierre.py)
@@ -62,3 +64,5 @@ H06-I fase 2: benchmark estático de octupolo com monopolo, dipolo e quadrupolo 
 H06-J: reprodução simbólica da região interior de um capacitor planar relativístico conhecido (8 testes locais OK: `python -m unittest -v h06_capacitor`). Junções do artigo requerem energia negativa; boost tangencial não altera invariantes. Geometria finita, fonte quântica e dobra permanecem em aberto.
 
 H06-J fase 2: benchmark estático de discos e cilindro com densidade total prescrita, 6 testes locais OK (`python -m unittest -v h06_placas_finitas`). Campo Maxwell de borda e tensões mecânicas locais ainda não calculados.
+
+H06-J fase 3: equação de Love resolvida para discos finitos, perfil eletrostático e contribuição local de Ricci. 8 testes locais OK (`python -m unittest -v h06_bordas`, requer NumPy). Tensor total e gravidade global ainda pendentes.

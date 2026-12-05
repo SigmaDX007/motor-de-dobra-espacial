@@ -2,7 +2,7 @@
 
 Pesquisa teórica e computacional sobre métricas de dobra, relatividade geral, teoria quântica de campos e cosmologia.
 
-**Versão documental 0.9.0 — 2026-12-05.** Não existe demonstração experimental de um motor de dobra superluminal nesta revisão.
+**Versão documental 0.10.0 — 2026-12-05.** Não existe demonstração experimental de um motor de dobra superluminal nesta revisão.
 
 ## Pergunta central
 É possível obter um tensor energia-momento fisicamente realizável, incluindo contribuições quânticas renormalizadas, capaz de produzir uma geometria de dobra localizada, controlável e estável?
@@ -28,6 +28,8 @@ Pesquisa teórica e computacional sobre métricas de dobra, relatividade geral, 
 - [H06-H — Polarização Euler–Heisenberg](docs/H06-H-polarizacao-euler-heisenberg.md)
 - [Benchmark simbólico de polarização](h06_polarizacao.py)
 - [H06-I — Aceleração, aniquilação e momento](docs/H06-I-aceleracao-aniquilacao-e-momento.md)
+- [H06-I — Multipolos e assimetria tidal](docs/H06-I-multipolos-e-assimetria-tidal.md)
+- [Benchmark de multipolos](h06_multipolos.py)
 
 - [Benchmark numérico e resultados](docs/benchmark-2026-12-05.md)
 - [Código Python e testes](alcubierre.py)
@@ -50,3 +52,5 @@ H06-G: hipótese condicional de retenção de energia em setor dinâmico do vác
 H06-H: tensor efetivo de Euler–Heisenberg em campo fraco, traço, focalização e simetria. Execute `python -m unittest -v h06_polarizacao` com SymPy 1.14.0 (8 testes locais OK). Sem solução localizada autoconsistente.
 
 H06-I: balanço covariante de momento e distinção entre assimetria de referencial, emissão e curvatura física; mecanismo quântico localizado em aberto.
+
+H06-I fase 2: benchmark estático de octupolo com monopolo, dipolo e quadrupolo fixos (6 testes locais OK: `python -m unittest -v h06_multipolos`). Fonte dinâmica conservada proposta, ainda não simulada.

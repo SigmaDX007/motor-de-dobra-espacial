@@ -2,7 +2,7 @@
 
 Pesquisa teórica e computacional sobre métricas de dobra, relatividade geral, teoria quântica de campos e cosmologia.
 
-**Versão documental 0.3.0 — 2026-12-05.** Não existe demonstração experimental de um motor de dobra superluminal nesta revisão.
+**Versão documental 0.4.0 — 2026-12-05.** Não existe demonstração experimental de um motor de dobra superluminal nesta revisão.
 
 ## Pergunta central
 É possível obter um tensor energia-momento fisicamente realizável, incluindo contribuições quânticas renormalizadas, capaz de produzir uma geometria de dobra localizada, controlável e estável?
@@ -17,6 +17,8 @@ Pesquisa teórica e computacional sobre métricas de dobra, relatividade geral, 
 - [Revisão inicial e referências](docs/revisao-2026-12-05.md)
 - [Hipóteses e roteiro de validação](docs/hipoteses-e-validacao.md)
 - [H06 — Conversão do vácuo, pares e curvatura](docs/H06-conversao-vacuo-e-curvatura.md)
+- [H06 — Resposta cíclica e gravidade estocástica](docs/H06-resposta-ciclica-e-gravidade-estocastica.md)
+- [Benchmark H06 de ciclos](h06_ciclos.py)
 
 - [Benchmark numérico e resultados](docs/benchmark-2026-12-05.md)
 - [Código Python e testes](alcubierre.py)
@@ -24,5 +26,8 @@ Pesquisa teórica e computacional sobre métricas de dobra, relatividade geral, 
 ## Método de pesquisa e versionamento
 Registrar data de publicação e consulta, DOI/arXiv, estado editorial, hipóteses, resultados, limitações e evidência contrária. Distinguir resultados observacionais/experimentais, resultados matemáticos condicionais e conjecturas. Não confundir uma métrica prescrita com uma solução dinâmica produzida por matéria conhecida. Não apresentar preprints como resultados experimentalmente demonstrados. Novas revisões devem ser acrescentadas com data ISO e commits descritivos; preservar as versões anteriores. Sem dados pessoais ou material de terceiros integralmente reproduzido.
 
+## Hipóteses em aberto
+Não demonstrado não equivale a refutado. Resultados condicionais não devem ser extrapolados além de suas premissas. Preservar questões em aberto e registrar evidências favoráveis e contrárias, com critérios de validação. A H06 inclui investigação de vácuo dinâmico, flutuações do tensor de energia-momento e resposta gravitacional cíclica; a existência de fonte física autoconsistente permanece aberta.
+
 ## Status
-Fase 2: benchmark numérico inicial publicado. Nove testes unitários passaram localmente; derivação independente do tensor completo ainda pendente. Execute `python -m unittest -v alcubierre` na raiz. Monitoramento bibliográfico semanal configurado externamente ao repositório.
+Fase 2: benchmark numérico inicial publicado. Nove testes unitários passaram localmente; derivação independente do tensor completo ainda pendente. Execute `python -m unittest -v alcubierre` na raiz. Monitoramento bibliográfico semanal configurado externamente ao repositório. H06: benchmark de desvio geodésico com curvatura prescrita; execute `python h06_ciclos.py`. O cálculo local verificou 4 determinantes e 4 traços; não constitui simulação Einstein-QED.

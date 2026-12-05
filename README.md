@@ -2,7 +2,7 @@
 
 Pesquisa teórica e computacional sobre métricas de dobra, relatividade geral, teoria quântica de campos e cosmologia.
 
-**Versão documental 0.7.0 — 2026-12-05.** Não existe demonstração experimental de um motor de dobra superluminal nesta revisão.
+**Versão documental 0.8.0 — 2026-12-05.** Não existe demonstração experimental de um motor de dobra superluminal nesta revisão.
 
 ## Pergunta central
 É possível obter um tensor energia-momento fisicamente realizável, incluindo contribuições quânticas renormalizadas, capaz de produzir uma geometria de dobra localizada, controlável e estável?
@@ -24,6 +24,9 @@ Pesquisa teórica e computacional sobre métricas de dobra, relatividade geral, 
 - [H06 — Pulsos, memória e vorticidade](docs/H06-pulsos-memoria-vorticidade.md)
 - [Benchmark de pulsos finitos](h06_pulsos.py)
 - [H06-G — Formação de pares e energia escura](docs/H06-formacao-de-pares-e-energia-escura.md)
+- [H06-H — Separação de cargas e anisotropia](docs/H06-H-separacao-de-cargas-e-anisotropia.md)
+- [H06-H — Polarização Euler–Heisenberg](docs/H06-H-polarizacao-euler-heisenberg.md)
+- [Benchmark simbólico de polarização](h06_polarizacao.py)
 
 - [Benchmark numérico e resultados](docs/benchmark-2026-12-05.md)
 - [Código Python e testes](alcubierre.py)
@@ -42,3 +45,5 @@ H06 fase 3: benchmark 3D em onda plana de vácuo, com cáusticas mesmo em regime
 H06 fase 4: memória de velocidade de segunda ordem para pulsos tidais de integral nula e comparação de vorticidade inicial. Execute `python -m unittest -v h06_pulsos` (6 testes locais OK) e `python h06_pulsos.py`. A origem quântica dos pulsos permanece em aberto.
 
 H06-G: hipótese condicional de retenção de energia em setor dinâmico do vácuo quando a formação de pares é suprimida; comparação com modelos concorrentes de pressão efetiva de criação. Sem confirmação microscópica.
+
+H06-H: tensor efetivo de Euler–Heisenberg em campo fraco, traço, focalização e simetria. Execute `python -m unittest -v h06_polarizacao` com SymPy 1.14.0 (8 testes locais OK). Sem solução localizada autoconsistente.
